@@ -31,10 +31,6 @@ You can try small interactive versions of them [on my portfolio](https://ranimbe
   <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,cs,php,angular,symfony,fastapi,htmx,androidstudio,docker,linux,postgres,mysql,mongodb,firebase,grafana,prometheus,git,github,gitlab,vscode,idea&perline=13&theme=light" alt="HTML, CSS, JavaScript, Python, Java, C++, C#, PHP, Angular, Symfony, FastAPI, HTMX, Android Studio, Docker, Linux, PostgreSQL, MySQL, MongoDB, Firebase, Grafana, Prometheus, Git, GitHub, GitLab, VS Code, IntelliJ IDEA">
 </picture>
 
-### Learning now
-
-I earned **CCNA 1** in July 2026, and **CCNA 2** is next. I'm always open to collaborations, so feel free to write to me.
-
 ### GitHub analytics
 
 <picture>
