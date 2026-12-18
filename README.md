@@ -24,6 +24,20 @@ You can try small interactive versions of them [on my portfolio](https://ranimbe
 - [**beyond-ensemble-accuracy**](https://github.com/ranimbensalem/beyond-ensemble-accuracy): a group project for our machine learning course at ESPRIT. We reproduce and extend a 2024 study on disease prediction, in Python.
 - [**AutoLoc**](https://github.com/ranimbensalem/AutoLoc): a Spring Boot practice project from my class workshops (TP) at ESPRIT. It is a REST API for a car rental agency, in Java with MySQL.
 
+### Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="My tech stack: cloud and infrastructure, AI and machine learning, programming, web, mobile, cybersecurity, databases and tools.">
+</picture>
+
 ### Learning now
 
 I earned **CCNA 1** in July 2026, and **CCNA 2** is next. I'm always open to collaborations, so feel free to write to me.
+
+### Contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ranimbensalem/ranimbensalem/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ranimbensalem/ranimbensalem/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions.">
+</picture>
