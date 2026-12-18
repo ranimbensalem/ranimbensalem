@@ -35,7 +35,7 @@ You can try small interactive versions of them [on my portfolio](https://ranimbe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ranimbensalem&hide_border=false&border_radius=18&date_format=M%20j%5B%2C%20Y%5D&background=2F231C&border=4B3A2F&stroke=4B3A2F&ring=F08C9D&fire=F08C9D&currStreakNum=F3E9DA&sideNums=F3E9DA&currStreakLabel=F08C9D&sideLabels=C0AD9A&dates=9C8A7A">
-  <img src="https://streak-stats.demolab.com?user=ranimbensalem&hide_border=false&border_radius=18&date_format=M%20j%5B%2C%20Y%5D&background=FBF7EF&border=D9CBB5&stroke=D9CBB5&ring=9B2740&fire=9B2740&currStreakNum=2A1D17&sideNums=2A1D17&currStreakLabel=9B2740&sideLabels=67564A&dates=8A7868" width="100%" alt="My GitHub contributions and streaks.">
+  <img src="https://streak-stats.demolab.com?user=ranimbensalem&hide_border=false&border_radius=18&date_format=M%20j%5B%2C%20Y%5D&background=FBF7EF&border=D9CBB5&stroke=D9CBB5&ring=9B2740&fire=9B2740&currStreakNum=2A1D17&sideNums=2A1D17&currStreakLabel=9B2740&sideLabels=67564A&dates=8A7868" width="495" alt="My GitHub contributions and streaks.">
 </picture>
 
 ### Contribution graph
